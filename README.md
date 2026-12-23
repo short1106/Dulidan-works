@@ -13,6 +13,7 @@ Alle Dateien bleiben auf deinem Computer.
 | **Dulidan Ledger** | Angebote, Rechnungen, Zahlungen, Mahnungen | Version 1 fertig, vor dem Verkauf vom Steuerberater prüfen |
 | **Dulidan Prism** | Folien und Präsentationen | Version 1 fertig |
 | **Dulidan Grid** | Tabellen und Rechnen | Version 1 fertig |
+| **Dulidan Vertex** | Vektorgrafik: Flyer, Logos, Schilder | Version 1 fertig |
 
 ## Glyph starten (Windows)
 
@@ -199,6 +200,21 @@ ersten Mal).
 - **Excel-Dateien (.xlsx) öffnen und speichern**, CSV öffnen und speichern, PDF (auch quer).
 - Eigenes Format `.grid`, Sicherungskopie nach einem Absturz.
 
+## Vertex starten (Windows)
+
+Doppelklick auf **`Vertex starten.bat`** (oder „Vertex testen (wie neu).bat“ für einen Start wie beim
+ersten Mal).
+
+### Vertex (Vektorgrafik)
+- Flyer, Aushänge, Schilder, Logos, Einladungen und Visitenkarten gestalten. Alles bleibt scharf,
+  egal wie groß es gedruckt wird.
+- Fertige Seitengrößen: A4, A5, A3, Visitenkarte, Quadrat für soziale Medien, Banner.
+- Formen: Rechteck (auch mit runden Ecken), Kreis, Linie mit Pfeil, Vieleck, Stern, Text, Stift
+  zum Freihand-Zeichnen und Bilder.
+- Farben, Rand, Deckkraft, Drehen, Ausrichten, Ebenen (ausblenden, sperren, Reihenfolge).
+- Speichern als PDF (in genau der Seitengröße), als Bild (PNG) und als SVG für Druckereien.
+- Eigenes Format `.vertex`, Sicherungskopie nach einem Absturz, Rückgängig.
+
 ## Fertige EXE-Dateien herunterladen (ohne Node.js)
 
 Bei jedem Hochladen baut GitHub die Programme automatisch auf einem Windows-Rechner und legt sie
@@ -218,6 +234,7 @@ auf der Seite **Releases → „Dulidan Works – neueste Version“** ab. Die L
 | [Dulidan-Ledger.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Ledger.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Ledger-Setup.exe) | Ledger direkt starten / installieren |
 | [Dulidan-Prism.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Prism.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Prism-Setup.exe) | Prism direkt starten / installieren |
 | [Dulidan-Grid.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Grid.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Grid-Setup.exe) | Grid direkt starten / installieren (.grid-Dateien per Doppelklick) |
+| [Dulidan-Vertex.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Vertex.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Vertex-Setup.exe) | Vertex direkt starten / installieren (.vertex-Dateien per Doppelklick) |
 
 Das Repository ist privat: Die Links funktionieren, wenn du bei GitHub angemeldet bist.
 

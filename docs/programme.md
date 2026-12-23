@@ -80,6 +80,24 @@ PDF vom aktuellen Blatt (Hoch- oder Querformat). Sicherungskopie nach Absturz, R
 Basis: große Zellen, nur Summe, Fett, Euro, Speichern, PDF. Experte/Pro: alles.
 Noch nicht: Diagramme, Zellen verbinden, Rahmenlinien, bedingte Formatierung.
 
+## Vertex (Vektorgrafik) – fertig
+Ordner `apps/vertex`. Eine Seite (Zeichenfläche) mit Formen; Dateien mit der Endung .vertex
+(JSON, Version 1). Kern selbst geschrieben: `src/main/drawing.ts` (Formen, Ändern, Ausrichten,
+Reihenfolge, Freihand-Linien vereinfachen, Dateiformat mit Prüfung beim Öffnen) und `src/main/svg.ts`
+(eine Beschreibung für Bildschirm, SVG-Datei, PNG und PDF, damit alles gleich aussieht).
+Formen: Rechteck (runde Ecken), Kreis/Ellipse, Linie (Pfeilspitze), Vieleck, Stern, Text (mehrzeilig,
+vier Schriften, fett/kursiv, Ausrichtung), Stift (Freihand, geglättet), Bild (PNG/JPG/GIF/WebP, in der
+Datei gespeichert, große Fotos auf 2400 px verkleinert; Bilder aus dem Internet werden beim Öffnen
+abgelehnt). Füllung, Rand, Randbreite, Deckkraft, Drehen, Position/Größe als Zahl.
+Auswählen, Verschieben (mit Einrasten an Seitenmitte und -rand), Größe ändern an 8 Griffen
+(Umschalt: Seitenverhältnis), Linienenden ziehen, Rahmen aufziehen, Strg+A/C/X/V/D, Ebenen-Liste
+(ausblenden, sperren). Volle Tastatur: Tab wählt die nächste Form, Pfeile verschieben, Buchstaben
+wählen Werkzeuge.
+Ausgabe: PDF in genau der Seitengröße (z. B. 85 × 55 mm), PNG (scharf, mind. 2000 px), SVG mit
+eingebetteten Schriften. Sicherungskopie nach Absturz, Rückgängig (100 Schritte).
+Basis: große Knöpfe mit Text, die wichtigsten Formen, Farben, PDF und PNG. Experte/Pro: alles.
+Noch nicht: Pfade Punkt für Punkt bearbeiten (Bézier), Gruppen, Verläufe, Text entlang einer Linie,
+SVG-Dateien öffnen.
+
 ## Später
-- **Vertex** (Vektordesign).
 - **April:** KI im Pro-Modus. Bisher nur Platzhalter-Seitenleiste in Glyph, Pixel, Relay, Cortex.

@@ -10,6 +10,8 @@ export interface PdfOptions {
   noMargins?: boolean
   /** Small page number at the bottom (default: yes). */
   pageNumbers?: boolean
+  /** Own page size in inches instead of A4, e.g. for a business card. */
+  pageSize?: { width: number; height: number }
 }
 
 /**
@@ -29,7 +31,7 @@ export async function renderPdf(contents: WebContents, options: PdfOptions = {})
   const css = await contents.insertCSS('@media print { :root { color-scheme: light !important; } * { caret-color: transparent !important; } }')
   try {
     return await contents.printToPDF({
-      pageSize: 'A4',
+      pageSize: options.pageSize ?? 'A4',
       landscape: options.landscape ?? false,
       printBackground: true,
       margins: { top: margin, bottom: margin, left: margin, right: margin },

@@ -4,6 +4,13 @@ Diese Datei listet alle fremden Bibliotheken, die Dulidan Works verwendet.
 Erlaubt sind nur MIT, Apache 2.0, BSD und ISC, bei Schriften die SIL Open
 Font License (OFL). Keine GPL, keine AGPL.
 
+## In Dulidan Vertex enthalten
+
+Vertex nutzt nur die gemeinsamen Grundbausteine (electron, react, lucide-react, die Schriften Inter
+und Rajdhani unter SIL OFL 1.1). Zeichnen, SVG-Ausgabe und Dateiformat sind selbst geschrieben;
+SVG ist ein offener Standard des W3C. Beim Speichern als SVG werden die benutzten Schriften Inter
+und Rajdhani in die Datei eingebettet; die OFL erlaubt das.
+
 ## In Dulidan Grid enthalten
 
 Grid nutzt dieselben Grundbausteine wie die anderen Programme (electron, react, lucide-react,
