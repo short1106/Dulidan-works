@@ -10,7 +10,7 @@ einem npm-Monorepo. Hersteller: Dulidan Studios (Einzelgründer).
 Einmalkauf ohne Abo, alle Dateien lokal, keine Cloud, keine Konten, keine Telemetrie.
 Zielgruppe: Privatleute, Senioren, PC-Einsteiger, Kleinbetriebe (z. B. Handwerker).
 
-## Programme und Status (Stand 11.11.2026)
+## Programme und Status (Stand 23.12.2026)
 
 | Programm | Aufgabe (Gegenstück) | Status |
 | --- | --- | --- |
@@ -21,7 +21,8 @@ Zielgruppe: Privatleute, Senioren, PC-Einsteiger, Kleinbetriebe (z. B. Handwerke
 | Radar | Akquise per Mail und Brief | fertig (Version 1, 11.11.2026), `apps/radar`: Antworten per IMAP, Brief-PDF. Vorlage: `dulidan-akquise/` |
 | Ledger | Rechnungen und Angebote | fertig (Version 1, 11.11.2026), `apps/ledger`: Zahlungen, Mahnungen, DATEV-Export |
 | Prism | Folien (PowerPoint) | fertig (Version 1, 11.11.2026), `apps/prism`: Designs, Folienfarben, Bilder, Übergänge |
-| Grid / Vertex | Tabelle / Vektordesign | nicht angelegt |
+| Grid | Tabelle (Excel) | fertig (Version 1, 23.12.2026), `apps/grid`: eigenes Rechenwerk, .xlsx/.csv, `.grid`-Format |
+| Vertex | Vektordesign | nicht angelegt |
 | April | KI in allen Programmen (Pro-Modus) | nur Platzhalter-Seitenleiste, sendet nichts |
 
 Als Nächstes, in dieser Reihenfolge:
@@ -39,7 +40,9 @@ Als Nächstes, in dieser Reihenfolge:
 4. Zentral seit 11.11.2026: `packages/design-system/src/base.css` (Grundschrift, Farben, weißes Papier
    beim Drucken), Hellakzent im hellen Design = #8122b5 (WCAG AA), `renderPdf` mit Optionen
    (Querformat, ohne Rand) und ohne Schreib-Cursor; BootAnimation `pace="quick"` (Glyph, etwa 3 s).
-5. Als Nächstes: unklar. Der Nutzer entscheidet zwischen Grid und Vertex.
+5. ~~Grid Version 1~~ (23.12.2026). Offen: Test mit echten Excel-Dateien des Nutzers.
+   Ideen für Grid Version 2: Diagramme, Rahmenlinien, Zellen verbinden.
+6. Als Nächstes: unklar (Vertex, April oder Verbesserungen). Der Nutzer entscheidet.
 
 Details je Programm: `docs/programme.md`.
 
@@ -70,7 +73,7 @@ nie committen, nie lesen oder ausgeben, außer der Nutzer verlangt es ausdrückl
 
 ## Befehle (im Hauptordner)
 
-- Starten: `npm run dev` (Glyph), `npm run dev:pixel`, `npm run dev:relay`, `npm run dev:cortex`, usw.
+- Starten: `npm run dev` (Glyph), `npm run dev:pixel`, `npm run dev:relay`, `npm run dev:cortex`, `npm run dev:grid` usw.
 - Tests: `npm test` (alle) oder `npm test --workspace @dulidan/<name>`
 - Typprüfung: `npm run typecheck`
 - Bauen: `npm run build`; Windows-Installer: `npm run dist:win`, `dist:win:pixel`,

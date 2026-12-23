@@ -12,6 +12,7 @@ Alle Dateien bleiben auf deinem Computer.
 | **Dulidan Radar** | Kunden finden und anschreiben (Akquise) | Version 1 fertig, vor dem Verkauf rechtlich prüfen |
 | **Dulidan Ledger** | Angebote, Rechnungen, Zahlungen, Mahnungen | Version 1 fertig, vor dem Verkauf vom Steuerberater prüfen |
 | **Dulidan Prism** | Folien und Präsentationen | Version 1 fertig |
+| **Dulidan Grid** | Tabellen und Rechnen | Version 1 fertig |
 
 ## Glyph starten (Windows)
 
@@ -180,6 +181,24 @@ Test-Ordner; deine echten Daten bleiben unberührt.
 - **Designs** für die ganze Präsentation, eigene **Farbe** pro Folie, **Bilder** auf Folien,
   **Übergänge** beim Vorführen.
 
+## Grid starten (Windows)
+
+Doppelklick auf **`Grid starten.bat`** (oder „Grid testen (wie neu).bat“ für einen Start wie beim
+ersten Mal).
+
+### Grid (Tabellen)
+- Zellen mit Zahlen, Text, Datum, Euro und Prozent. Einfach lostippen: „12,50 €“ wird automatisch
+  als Euro-Betrag erkannt, „24.12.2026“ als Datum.
+- **Formeln auf Deutsch**, z. B. `=SUMME(B2:B10)`, `=WENN(B5>100;"viel";"wenig")`, `=SVERWEIS(…)`.
+  Über 40 Funktionen; die Seite **Formeln** im Programm erklärt sie. Beim Tippen einer Formel
+  kannst du Zellen einfach anklicken.
+- Knopf **Summe**: zählt die Zahlen darüber zusammen.
+- Fett, Kursiv, Ausrichtung, Zahlenformate, Hintergrundfarben, Spaltenbreite.
+- Mehrere Blätter, Zeilen und Spalten einfügen/löschen (Formeln wandern mit), Sortieren,
+  Kopieren und Einfügen (auch aus anderen Programmen), Rückgängig.
+- **Excel-Dateien (.xlsx) öffnen und speichern**, CSV öffnen und speichern, PDF (auch quer).
+- Eigenes Format `.grid`, Sicherungskopie nach einem Absturz.
+
 ## Fertige EXE-Dateien herunterladen (ohne Node.js)
 
 Bei jedem Hochladen baut GitHub die Programme automatisch auf einem Windows-Rechner und legt sie
@@ -198,6 +217,7 @@ auf der Seite **Releases → „Dulidan Works – neueste Version“** ab. Die L
 | [Dulidan-Radar.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Radar.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Radar-Setup.exe) | Radar direkt starten / installieren |
 | [Dulidan-Ledger.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Ledger.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Ledger-Setup.exe) | Ledger direkt starten / installieren |
 | [Dulidan-Prism.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Prism.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Prism-Setup.exe) | Prism direkt starten / installieren |
+| [Dulidan-Grid.exe](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Grid.exe) / [Setup](https://github.com/short1106/Dulidan-works/releases/latest/download/Dulidan-Grid-Setup.exe) | Grid direkt starten / installieren (.grid-Dateien per Doppelklick) |
 
 Das Repository ist privat: Die Links funktionieren, wenn du bei GitHub angemeldet bist.
 

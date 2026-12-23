@@ -1,0 +1,382 @@
+/* Grid layout. Colors and fonts come from the design system (tokens.css). */
+.grid-shell {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  height: 100vh;
+  overflow: hidden;
+}
+.grid-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border-right: 1px solid var(--dd-line);
+}
+.grid-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-family: var(--dd-font-display);
+  font-weight: 700;
+}
+.grid-file {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--dd-line);
+}
+.grid-file-title {
+  margin: 0;
+  font-family: var(--dd-font-display);
+  font-size: 1em;
+  color: var(--dd-text-muted);
+  text-transform: none;
+}
+.grid-nav {
+  overflow-y: auto;
+}
+.grid-toolbar .dd-button[aria-pressed='true'] {
+  background: var(--dd-primary);
+  color: var(--dd-on-primary);
+  border-color: var(--dd-accent);
+}
+.grid-main {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.grid-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+  padding: 8px 12px 6px;
+  gap: 6px;
+}
+.grid-text-page {
+  padding: 24px 32px;
+  overflow: auto;
+}
+.grid-text-page h1 {
+  font-family: var(--dd-font-display);
+}
+.grid-card {
+  margin: 12px 0;
+}
+.grid-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.grid-toolbar svg {
+  width: var(--dd-icon-size);
+  height: var(--dd-icon-size);
+  vertical-align: -3px;
+}
+.grid-title {
+  font-family: var(--dd-font-display);
+  font-weight: 700;
+  font-size: 1.2em;
+  margin: 0 8px 0 0;
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.grid-muted {
+  color: var(--dd-text-muted);
+  font-size: 0.85em;
+}
+.grid-check,
+.grid-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.grid-select select {
+  min-height: var(--dd-control-height);
+  background: var(--dd-surface);
+  color: var(--dd-text);
+  border: var(--dd-border);
+  border-radius: var(--dd-radius-control);
+  padding: 0 6px;
+  font: inherit;
+}
+.grid-fills {
+  display: inline-flex;
+  gap: 4px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.grid-fill {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--dd-line-strong);
+  cursor: pointer;
+}
+.grid-fill[aria-pressed='true'] {
+  outline: 2px solid var(--dd-focus);
+}
+.grid-fill-none {
+  background: linear-gradient(135deg, #fff 45%, #c0392b 47%, #c0392b 53%, #fff 55%);
+}
+:root[data-mode='basic'] .grid-fill {
+  width: 40px;
+  height: 40px;
+}
+.grid-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Name box and formula bar */
+.grid-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.grid-name-box,
+.grid-bar-input {
+  min-height: var(--dd-control-height);
+  background: var(--dd-surface);
+  color: var(--dd-text);
+  border: var(--dd-border);
+  border-radius: var(--dd-radius-control);
+  padding: 0 8px;
+  font: inherit;
+}
+.grid-name-box {
+  width: 110px;
+  font-family: var(--dd-font-display);
+  font-weight: 700;
+  text-align: center;
+}
+.grid-bar-input {
+  flex: 1;
+  font-family: ui-monospace, Consolas, monospace;
+}
+.grid-fx {
+  font-style: italic;
+  font-weight: 700;
+  color: var(--dd-accent-light);
+}
+
+/* The table: white paper with dark text in both color modes, like a printout. */
+.grid-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  border: var(--dd-border);
+  border-radius: 6px;
+  background: var(--dd-paper);
+}
+.grid-table {
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: var(--dd-paper-text);
+  font-size: var(--dd-font-size);
+  outline: none;
+}
+.grid-table th,
+.grid-table td {
+  box-sizing: border-box;
+  padding: 0 5px;
+  border-right: 1px solid #d9d3e0;
+  border-bottom: 1px solid #d9d3e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.grid-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: #efe9f5;
+  font-weight: 600;
+  text-align: center;
+  user-select: none;
+  cursor: s-resize;
+}
+.grid-table thead th.grid-corner {
+  left: 0;
+  z-index: 4;
+  cursor: pointer;
+}
+.grid-row-head {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #efe9f5;
+  font-weight: 600;
+  text-align: center;
+  user-select: none;
+  cursor: e-resize;
+}
+.grid-table th.is-marked {
+  background: #ddc9f0;
+  color: #3d0f5c;
+}
+.grid-col-head {
+  position: relative;
+}
+.grid-resize {
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 7px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 5;
+}
+.grid-cell {
+  cursor: cell;
+  background: var(--dd-paper);
+}
+.grid-cell.is-marked {
+  background-image: linear-gradient(rgb(129 34 181 / 16%), rgb(129 34 181 / 16%));
+}
+.grid-cell.is-active {
+  box-shadow: inset 0 0 0 2px #8122b5;
+  background-image: none;
+}
+.grid-table:focus-visible .grid-cell.is-active,
+.grid-table:focus .grid-cell.is-active {
+  box-shadow: inset 0 0 0 3px #8122b5;
+}
+.grid-cell.is-error {
+  color: #a3102a;
+}
+.grid-cell.can-spill {
+  overflow: visible;
+  text-overflow: clip;
+}
+.grid-spill {
+  position: relative;
+  z-index: 1;
+  padding-right: 3px;
+  background: inherit;
+}
+.grid-cell-input {
+  width: calc(100% + 10px);
+  height: 100%;
+  margin: 0 -5px;
+  box-sizing: border-box;
+  border: 2px solid #c020b8;
+  padding: 0 4px;
+  font: inherit;
+  color: var(--dd-paper-text);
+  background: #fff;
+  outline: none;
+}
+
+/* Below the table */
+.grid-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.grid-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.grid-tablist {
+  display: flex;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+.grid-tab {
+  min-height: var(--dd-control-height);
+  padding: 0 14px;
+  border: var(--dd-border);
+  border-radius: 0 0 8px 8px;
+  background: var(--dd-surface);
+  color: var(--dd-text);
+  font: inherit;
+  cursor: pointer;
+}
+.grid-tab[aria-selected='true'] {
+  background: var(--dd-primary);
+  color: var(--dd-on-primary);
+  font-weight: 700;
+}
+.grid-status {
+  margin-left: auto;
+  color: var(--dd-text-muted);
+}
+
+/* Help */
+.grid-help-list div {
+  display: grid;
+  grid-template-columns: minmax(180px, 38%) 1fr;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--dd-line);
+}
+.grid-help-list dt,
+.grid-help-list dd {
+  margin: 0;
+}
+.grid-help-list code {
+  color: var(--dd-accent-light);
+}
+:root[data-theme='light'] .grid-help-list code {
+  color: var(--dd-primary);
+}
+
+/* The print layout is only shown when the PDF is made. */
+.grid-print {
+  display: none;
+}
+@media print {
+  .grid-shell {
+    display: block;
+    height: auto;
+    overflow: visible;
+  }
+  .grid-no-print {
+    display: none !important;
+  }
+  .grid-print {
+    display: block;
+    color: #000;
+    font-family: var(--dd-font-ui);
+    font-size: 10pt;
+  }
+  .grid-print h1 {
+    font-family: var(--dd-font-display);
+    font-size: 14pt;
+    margin: 0 0 8px;
+  }
+  .grid-print table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .grid-print td {
+    border: 0.5pt solid #999;
+    padding: 2px 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .grid-print tr {
+    break-inside: avoid;
+  }
+}

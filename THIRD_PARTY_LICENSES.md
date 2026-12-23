@@ -4,6 +4,16 @@ Diese Datei listet alle fremden Bibliotheken, die Dulidan Works verwendet.
 Erlaubt sind nur MIT, Apache 2.0, BSD und ISC, bei Schriften die SIL Open
 Font License (OFL). Keine GPL, keine AGPL.
 
+## In Dulidan Grid enthalten
+
+Grid nutzt dieselben Grundbausteine wie die anderen Programme (electron, react, lucide-react,
+Schriften). Das Rechenwerk für Formeln ist selbst geschrieben. Für Excel-Dateien (.xlsx, offener
+Standard ECMA-376) kommt diese Bibliothek dazu:
+
+| Bibliothek | Version | Lizenz | Wofür |
+| --- | --- | --- | --- |
+| fflate | 0.8.3 | MIT | ZIP-Archiv lesen und schreiben (eine .xlsx-Datei ist ein ZIP-Archiv) |
+
 ## In Dulidan Cortex enthalten
 
 Cortex nutzt dieselben Grundbausteine wie Glyph (electron, react, TipTap mit

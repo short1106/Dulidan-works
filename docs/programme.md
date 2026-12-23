@@ -64,6 +64,22 @@ Designs für die ganze Präsentation (Dulidan Nacht, Hell, Papier, Ozean, Wald),
 in der Datei gespeichert, große Fotos auf 1920 px verkleinert), Übergänge Ohne/Überblenden/Schieben
 (aus bei „Bewegung reduzieren“). PDF im Querformat, eine Folie pro Seite, ohne Rand.
 
+## Grid (Tabellen) – fertig
+Ordner `apps/grid`. Tabellen mit mehreren Blättern; Dateien mit der Endung .grid (JSON, Version 1).
+Rechenwerk selbst geschrieben (`apps/grid/src/main/engine`): deutsche Formeln mit Semikolon
+(`=RUNDEN(A1;2)`), englische Namen gehen auch. Über 40 Funktionen (SUMME, MITTELWERT, WENN, SUMMEWENN,
+ZÄHLENWENN, SVERWEIS, WVERWEIS, RUNDEN, DATUM, HEUTE, VERKETTEN …), Bezüge mit $, andere Blätter
+(`Tabelle2!A1`), Fehlerwerte #DIV/0!, #WERT!, #BEZUG!, #NAME?, #NV, #ZAHL!, Zirkelbezüge (#ZIRKEL!).
+Eingabe erkennt Euro („12,50 €“), Prozent („19 %“) und Datum („24.12.2026“).
+Zeilen/Spalten einfügen und löschen passt Formeln an; Kopieren, Ausfüllen (Strg+D) und Sortieren
+verschieben relative Bezüge; Umbenennen eines Blattes ändert die Formeln mit.
+Excel (.xlsx) öffnen und speichern (Werte, Formeln, Fett/Kursiv, Ausrichtung, Zahlenformate,
+Hintergrund, Spaltenbreiten; keine Diagramme oder Makros), CSV öffnen und speichern (Semikolon,
+UTF-8; Formeln aus fremden CSV werden als Text gelesen, Texte mit = + - @ beim Export geschützt).
+PDF vom aktuellen Blatt (Hoch- oder Querformat). Sicherungskopie nach Absturz, Rückgängig (100 Schritte).
+Basis: große Zellen, nur Summe, Fett, Euro, Speichern, PDF. Experte/Pro: alles.
+Noch nicht: Diagramme, Zellen verbinden, Rahmenlinien, bedingte Formatierung.
+
 ## Später
-- **Grid** (Tabelle), **Vertex** (Vektordesign).
+- **Vertex** (Vektordesign).
 - **April:** KI im Pro-Modus. Bisher nur Platzhalter-Seitenleiste in Glyph, Pixel, Relay, Cortex.

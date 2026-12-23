@@ -1,0 +1,60 @@
+# Installer settings for Dulidan Grid (electron-builder).
+appId: de.dulidan.grid
+productName: Dulidan Grid
+copyright: Copyright © Dulidan Studios
+directories:
+  output: release
+  buildResources: build
+# Only the bundled app goes into the installer, no source code.
+files:
+  - out/**
+  - package.json
+# Double click on a .grid file opens Grid.
+fileAssociations:
+  - ext: grid
+    name: Grid-Tabelle
+    description: Dulidan Grid Tabelle
+    mimeType: application/x-dulidan-grid
+    icon: icon
+    role: Editor
+extraFiles:
+  - from: ../../THIRD_PARTY_LICENSES.md
+    to: THIRD_PARTY_LICENSES.md
+# Update feed: release file grid.yml, read by the installed app (packages/core/src/electron/updater.ts).
+publish:
+  provider: github
+  owner: short1106
+  repo: Dulidan-works
+  releaseType: release
+  channel: grid
+win:
+  target:
+    # Setup with start menu and desktop shortcut ...
+    - target: nsis
+      arch: [x64]
+    # ... and one EXE that starts directly, without installing.
+    - target: portable
+      arch: [x64]
+  icon: build/icon.ico
+portable:
+  artifactName: Dulidan-Grid.${ext}
+nsis:
+  # Classic setup with a choice of folder, no admin rights needed.
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Dulidan Grid
+  artifactName: Dulidan-Grid-Setup.${ext}
+  installerLanguages: [de_DE]
+  language: '1031'
+mac:
+  category: public.app-category.productivity
+  icon: build/icon.icns
+  target: dmg
+linux:
+  executableName: dulidan-grid
+  target: AppImage
+  category: Office
+  icon: build/icon.png
